@@ -1,0 +1,7 @@
+[OK] Acceso a /admin sin login: correctamente redirigido o muestra login.
+[OK] Login y acceso a /admin: acceso permitido y panel visible.
+[OK] Login y acceso a /usuario: acceso permitido y panel visible.
+[OK] Acceso a /usuario sin login: correctamente redirigido o muestra login.
+
+Total: 4 pruebas, 0 fallidas, 0 errores.
+Todas las pruebas pasaron correctamente.
